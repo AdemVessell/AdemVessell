@@ -81,6 +81,8 @@ An access-order comparison exposed repeated eviction in a proposed Chinese-calen
 
 ## Public security reporting
 
+Apple credited me alongside seven other researchers for reporting [CVE-2026-132452 in WebKit](https://support.apple.com/en-us/150149). The flaw could expose sensitive user information when WebKit processed malicious web content. Apple shipped the fix on 14 December 2026 across Safari, iOS, iPadOS, macOS and visionOS.
+
 Credited as **Arkhe**, alongside nine other reporters, in [Joomla’s CVE-2026-120653 advisory](https://developer.joomla.org/security-centre/1099-20261101-core-improper-acl-checks-in-webservice-endpoints.html) for missing access-control checks in webservice read actions. Joomla lists fixes in 5.4.11 and 6.2.1. This is shared reporting credit, not authorship of the fix or an independent fixed-version retest.
 
 ## Tools and experiments
