@@ -25,13 +25,16 @@ I want useful AI systems whose claims and actions can be checked. My work connec
 
 ## Merged upstream contributions
 
-Thirteen authored upstream pull requests have merged across seven repositories, checked on 9 December 2026. Acceptance applies to the individual changes.
+Fourteen authored upstream pull requests have merged across eight repositories, checked on 16 December 2026. Acceptance applies to the individual changes.
 
 **[NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator/pull/63)**  
 Added uncertainty estimates and paired-outcome reporting to help interpret agent-skill evaluations.
 
 **[NVIDIA SkillSpector #1164](https://github.com/NVIDIA/SkillSpector/pull/1164)** · Static-scan startup  
 Deferred OpenAI and Anthropic SDK imports for static `--no-llm` scans while preserving provider-control provenance and reporting. Added fresh-process regression tests that block the SDK imports and check the reports. Merged on 25 November 2026.
+
+**[pytest-xdist #1383](https://github.com/pytest-dev/pytest-xdist/pull/1383)** · Grouped test scheduling  
+With `--keep-duplicates`, pytest could collect a test twice while a grouped scheduler ran it only once. My fix tracks each occurrence separately, including when a worker restarts. Added regression tests for `loadscope`, `loadfile` and `loadgroup`. Merged into `master` on 15 December 2026.
 
 **[xDSL](https://github.com/xdslproject/xdsl/pulls?q=is%3Apr+is%3Amerged+author%3AAdemVessell)** · Six merged fixes  
 Repaired silent wrong results in loop flattening, floating-point optimizations, and dynamic-shape interpretation, alongside loop-rewrite and LLVM-backend checks.
@@ -64,7 +67,7 @@ Rejected the unspecified IPv4 source address `0.0.0.0` in the opt-in nstun backe
 
 ## Open proposals
 
-8 authored upstream proposals were open when this profile was checked on 9 December 2026. [See their detailed status and current limits](https://www.xn--arkh-eva.org/work/#pending).
+7 authored upstream proposals were open when this profile was checked on 16 December 2026. [See their detailed status and current limits](https://www.xn--arkh-eva.org/work/#pending).
 
 ## Review and qualification work
 
