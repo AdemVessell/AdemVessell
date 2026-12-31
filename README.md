@@ -10,7 +10,9 @@
 
 I'm Adem, an independent engineer working on **AI evaluation, software reliability, compiler correctness, and developer tools**. I also build interactive experiments in physics, graphics, and music.
 
-I enjoy working out why software fails, then building a fix other people can use. My projects usually grow through experiments, tests, and review.
+I like tracking down bugs that are easy to miss. In [pytest-xdist](https://github.com/pytest-dev/pytest-xdist/pull/1383), I fixed a scheduling bug that could run a test only once when pytest had collected it twice.
+
+[Sponsor my work for $5 a month](https://github.com/sponsors/AdemVessell) to help me reproduce bugs, write regression tests and see fixes through review.
 
 ## AI safety, evaluation, and reliability
 
